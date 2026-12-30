@@ -12,24 +12,24 @@
 class AgentRelay < Formula
   desc "Local-first CLI for handing AI coding sessions between agents without losing context"
   homepage "https://agent-relay.dev"
-  version "0.7.7"
+  version "0.8.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/bethvourc/agent--relay/releases/download/v0.7.7/relay-darwin-arm64"
-      sha256 "40e37571148454400ed9d673c2902151245289965123953760ced67988c6beb9"
+      url "https://github.com/bethvourc/agent--relay/releases/download/v0.8.0/relay-darwin-arm64"
+      sha256 "565482471e1678f74b40d9934187b93a83194cab53cb4bae4a51b911f72e7f11"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bethvourc/agent--relay/releases/download/v0.7.7/relay-linux-arm64"
-      sha256 "c257115c7d8772e8b7a99bc178b9a5c00e09d788d4bf5171bc6691f82e43b5a9"
+      url "https://github.com/bethvourc/agent--relay/releases/download/v0.8.0/relay-linux-arm64"
+      sha256 "5ba764ba9e2266995d1bb0d495e00432c9a364d64ba393acb430c790effdd3e7"
     end
     on_intel do
-      url "https://github.com/bethvourc/agent--relay/releases/download/v0.7.7/relay-linux-x64"
-      sha256 "444507d368cf0dafca4744839c677765b38ca7a4d0aa39db63e2f0889aef5e83"
+      url "https://github.com/bethvourc/agent--relay/releases/download/v0.8.0/relay-linux-x64"
+      sha256 "e75ba565b9a9cf21cf5c821aa6da2e3ce337549b4fa9c2570dea58fab9b3c00d"
     end
   end
 
